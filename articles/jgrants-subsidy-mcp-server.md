@@ -3,7 +3,7 @@ title: "Jグランツの補助金APIをMCPサーバーにした：AIに「うち
 emoji: "💴"
 type: "tech"
 topics: ["mcp", "cloudflare", "claude", "javascript", "api"]
-published: false
+published: true
 ---
 
 デジタル庁の補助金電子申請システム「Jグランツ」には、補助金の情報を取れる公開APIがあります。これをMCPサーバーにして、ClaudeやChatGPTなどのAIから「東京都の従業員20人の会社が使える、募集中の省エネの補助金は？」と聞けるようにしました。
